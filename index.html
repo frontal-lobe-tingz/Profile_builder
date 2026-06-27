@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Profile builder</title>
+    <link rel ="stylesheet" href="styles.css">
+<h1>Profile Builder</h1>
+</head>
+
+
+<body>
+<div class="container">
+
+
+    <label>Name</label>
+    <input type="text" id="name" placeholder="enter your name">
+
+    <label>Select your favourite language</label>
+    <select id="language" >
+
+        <option>
+    select--
+</option>
+<option>
+    Java
+</option>
+<option>
+    JavaScript
+</option>
+<option>
+    Python
+</option>
+    </select>
+
+    <label>enter you Biography</label>
+    <textarea id="Bio" placeholder="enter text here"></textarea>
+
+<button onclick="createProfile()">Create Profile</button>
+</div>
+<hr>
+
+<div class="profile-card">
+<h2 id="displayName">Your name</h2>
+
+<p id="displayLanguage">your favorite language</p>
+
+<p id="displayBio">Your bio</p>
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+
+
+</html>

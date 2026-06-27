@@ -1,0 +1,40 @@
+body{
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif
+;
+padding: 30px;
+margin-top: 5px;
+margin-bottom: 10px;
+}
+
+.container{
+    padding: 20px;
+width:300px;
+border-radius: 8px;
+margin-bottom: 20px;
+}
+input,textarea,select{
+    padding: 2px;
+    width: 100%;
+    margin-top: 5px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+}
+
+.profile-card{
+    padding :5px;
+    text-align: center;
+    width: 300px;
+}
+textarea{
+    height: 150px;
+}
+button{
+padding: 5px;
+border-radius: 15px;
+cursor: pointer;
+}
+
+button:hover{
+background:white;
+}
+
